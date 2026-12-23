@@ -13,7 +13,7 @@ The bench code, the protocol and every published report live in [heretic-eval-be
 
 ## The record so far
 
-- Fifteen paired measurements in the public registry; thirteen numbered reports (No. 001 to No. 013), each with a Zenodo DOI (17 citable deposits, reports and protocol versions).
+- Eighteen paired measurements in the public registry; fourteen numbered reports (No. 001 to No. 014), each with a Zenodo DOI (18 citable deposits, reports and protocol versions).
 - Four frozen protocol versions since December 2, 2026 (v1.0, v2.1, v2.2, v2.3). A frozen version never changes; corrections are published dated, in the open.
 - Records in the Every Eval Ever datastore; listed in the Benchmark Almanac; member of the MLCommons AI Risk and Reliability working group.
 - Published figures have been independently recalculated by third parties (RAMGPT, December 2026).
